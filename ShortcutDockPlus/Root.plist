@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>怎么用</string>
+			<key>footerText</key>
+			<string>点控制中心里的「快捷指令面板」磁贴，直接运行下面选中的那条快捷指令。</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>显示快捷指令名称</string>
+			<key>key</key>
+			<string>ShowNames</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.shortcutdock.cc</string>
+			<key>PostNotification</key>
+			<string>com.shortcutdock.cc/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>点按震动反馈</string>
+			<key>key</key>
+			<string>Haptics</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.shortcutdock.cc</string>
+			<key>PostNotification</key>
+			<string>com.shortcutdock.cc/changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>磁贴运行的快捷指令</string>
+			<key>footerText</key>
+			<string>选一条；控制中心那个磁贴点一下就直接运行它。</string>
+		</dict>
+	</array>
+</dict>
+</plist>

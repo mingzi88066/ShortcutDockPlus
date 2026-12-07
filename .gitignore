@@ -1,0 +1,9 @@
+.theos/
+packages/
+out/
+*.deb
+*.dylib
+.DS_Store
+Probe/.target-plus
+# Apelin's own project description (holds this device's projectID).
+apelin-project.json

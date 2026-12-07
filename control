@@ -1,0 +1,9 @@
+Package: com.shortcutdock.plus
+Name: 快捷指令面板 Plus
+Version: 1.4.4
+Architecture: iphoneos-arm64
+Description: Control Center module that runs the Shortcut you pick, one tap. roothide / rootless, CCSupport.
+Maintainer: mingzi88066
+Author: mingzi88066
+Section: Tweaks
+Depends: firmware (>= 15.0), com.opa334.ccsupport
